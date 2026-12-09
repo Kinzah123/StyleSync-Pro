@@ -1,7 +1,7 @@
 def calculate_size(brand, chest, waist, weight):
     brand = brand.lower()
     
-    # Brand-wise aur Chest/Waist/Weight ke hisab se smart logic
+    # Brand-wise aur Chest/Waist/Weight 
     if "khaadi" in brand:
         if chest > 40 or weight > 70:
             return "Large (Khaadi Fit)"
